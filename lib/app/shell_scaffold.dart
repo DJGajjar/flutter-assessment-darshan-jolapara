@@ -6,11 +6,36 @@ class ShellScaffold extends StatelessWidget {
   const ShellScaffold({super.key, required this.child});
 
   static const _tabs = [
-    (icon: Icons.play_circle_outline, activeIcon: Icons.play_circle, label: 'Feed', path: '/feed'),
-    (icon: Icons.grid_view_outlined, activeIcon: Icons.grid_view, label: 'Gallery', path: '/gallery'),
-    (icon: Icons.explore_outlined, activeIcon: Icons.explore, label: 'Explore', path: '/explore'),
-    (icon: Icons.bookmark_border, activeIcon: Icons.bookmark, label: 'Saved', path: '/bookmarks'),
-    (icon: Icons.settings_outlined, activeIcon: Icons.settings, label: 'Settings', path: '/settings'),
+    (
+      icon: Icons.play_circle_outline,
+      activeIcon: Icons.play_circle,
+      label: 'Feed',
+      path: '/feed'
+    ),
+    (
+      icon: Icons.grid_view_outlined,
+      activeIcon: Icons.grid_view,
+      label: 'Gallery',
+      path: '/gallery'
+    ),
+    (
+      icon: Icons.explore_outlined,
+      activeIcon: Icons.explore,
+      label: 'Explore',
+      path: '/explore'
+    ),
+    (
+      icon: Icons.bookmark_border,
+      activeIcon: Icons.bookmark,
+      label: 'Saved',
+      path: '/bookmarks'
+    ),
+    (
+      icon: Icons.settings_outlined,
+      activeIcon: Icons.settings,
+      label: 'Settings',
+      path: '/settings'
+    ),
   ];
 
   int _currentIndex(BuildContext context) {
@@ -36,7 +61,8 @@ class ShellScaffold extends StatelessWidget {
         destinations: _tabs
             .map((t) => NavigationDestination(
                   icon: Icon(t.icon),
-                  selectedIcon: Icon(t.activeIcon, color: const Color(0xFFFF2D55)),
+                  selectedIcon:
+                      Icon(t.activeIcon, color: const Color(0xFFFF2D55)),
                   label: t.label,
                 ))
             .toList(),
